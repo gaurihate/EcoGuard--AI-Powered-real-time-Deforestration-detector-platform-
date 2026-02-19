@@ -1,0 +1,18 @@
+# Core dependencies
+numpy
+opencv-python
+Pillow
+matplotlib
+
+# Deep learning
+ultralytics
+
+# Geospatial and visualization
+folium
+requests
+
+# Command line interface
+argparse
+
+flask
+Werkzeug

@@ -1,0 +1,33 @@
+DEFORESTATION DETECTION REPORT
+============================
+
+Date and Time: 2025-04-23 19:26:31
+Location: 3.46, 62.21
+Satellite Image: satellite_20250423_192628.jpg
+Map Visualization: deforestation_map_20250423_192631.html
+
+DETECTION RESULTS
+----------------
+Number of detections: 2
+
+Detection 1:
+  Class: water
+  Confidence: 93.21%
+  Affected Area: 99.55% of image
+  Severity: High
+
+Detection 2:
+  Class: water
+  Confidence: 37.40%
+  Affected Area: 45.87% of image
+  Severity: Low
+
+Total affected area: 145.41% of image
+High confidence affected area: 99.55% of image
+
+RECOMMENDATIONS
+---------------
+URGENT ACTION REQUIRED: High confidence deforestation detected.
+- Dispatch field team for ground verification
+- Alert local authorities
+- Schedule follow-up satellite monitoring in 7 days

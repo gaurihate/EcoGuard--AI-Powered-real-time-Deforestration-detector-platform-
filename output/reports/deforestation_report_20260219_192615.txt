@@ -1,0 +1,39 @@
+DEFORESTATION DETECTION REPORT
+============================
+
+Date and Time: 2026-02-19 19:26:15
+Location: -3.4653, -62.2159
+Satellite Image: satellite_20260219_192611.jpg
+Map Visualization: deforestation_map_20260219_192612.html
+
+DETECTION RESULTS
+----------------
+Number of detections: 3
+
+Detection 1:
+  Class: deforestation
+  Confidence: 85.00%
+  Affected Area: 3.81% of image
+  Severity: High
+
+Detection 2:
+  Class: deforestation
+  Confidence: 65.00%
+  Affected Area: 3.81% of image
+  Severity: Medium
+
+Detection 3:
+  Class: deforestation
+  Confidence: 45.00%
+  Affected Area: 2.86% of image
+  Severity: Medium
+
+Total affected area: 10.49% of image
+High confidence affected area: 3.81% of image
+
+RECOMMENDATIONS
+---------------
+URGENT ACTION REQUIRED: High confidence deforestation detected.
+- Dispatch field team for ground verification
+- Alert local authorities
+- Schedule follow-up satellite monitoring in 7 days

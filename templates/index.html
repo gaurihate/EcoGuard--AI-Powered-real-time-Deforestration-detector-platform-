@@ -1,0 +1,157 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deforestation Detection System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-tree logo-icon"></i>
+                <h2>ForestGuard</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li class="active">
+                    <a href="{{ url_for('index') }}"><i class="fas fa-home"></i>Home</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('dashboard') }}"><i class="fas fa-chart-line"></i>Dashboard</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('documentation') }}"><i class="fas fa-book"></i>Documentation</a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2025 ForestGuard</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <h1>Deforestation Detection System</h1>
+                <div class="user-actions">
+                    <button id="dark-mode-toggle"><i class="fas fa-moon"></i></button>
+                </div>
+            </header>
+
+            <div class="content-container">
+                <div class="welcome-section">
+                    <h2>Monitor Forest Changes with Satellite Imagery</h2>
+                    <p>Use our AI-powered deforestation detection system to identify and monitor potential deforestation activities using satellite imagery. Our system uses advanced object detection algorithms to detect changes in forest coverage.</p>
+                </div>
+
+                <div class="detection-form-container">
+                    <h3>Start Detection</h3>
+                    <div class="form-card">
+                        <div class="form-group">
+                            <label for="latitude">Latitude</label>
+                            <input type="number" id="latitude" step="0.000001" placeholder="e.g., 3.162456">
+                        </div>
+                        <div class="form-group">
+                            <label for="longitude">Longitude</label>
+                            <input type="number" id="longitude" step="0.000001" placeholder="e.g., 73.498672">
+                        </div>
+                        <div class="form-group">
+                            <label for="area-size">Area Size (in degrees)</label>
+                            <input type="number" id="area-size" step="0.001" value="0.01">
+                            <small>Recommended: 0.01 for small areas, 0.05 for larger areas</small>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="days-back">Days Back</label>
+                                <input type="number" id="days-back" value="30">
+                            </div>
+                            <div class="form-group half">
+                                <label for="cloud-coverage">Max Cloud Coverage (%)</label>
+                                <input type="number" id="cloud-coverage" value="20">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email for Alerts (Optional)</label>
+                            <input type="email" id="email" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="trends-analysis">
+                            <label for="trends-analysis">Perform Historical Trend Analysis</label>
+                        </div>
+                        <div class="form-actions">
+                            <button id="detect-btn" class="primary-btn">
+                                <i class="fas fa-satellite"></i> Start Detection
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="detection-results" class="detection-results hidden">
+                    <h3>Detection Results</h3>
+                    <div class="loading-indicator">
+                        <div class="spinner"></div>
+                        <p id="progress-status">Fetching satellite imagery...</p>
+                    </div>
+                    
+                    <div id="results-content" class="hidden">
+                        <div class="results-grid">
+                            <div class="result-card">
+                                <h4>Satellite Image</h4>
+                                <div class="image-container">
+                                    <img id="satellite-image" src="" alt="Satellite Image">
+                                </div>
+                            </div>
+                            <div class="result-card">
+                                <h4>Detection Map</h4>
+                                <div class="iframe-container">
+                                    <iframe id="map-frame" src="" frameborder="0"></iframe>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="detections-summary" class="result-card">
+                            <h4>Detection Summary</h4>
+                            <div class="detections-table-container">
+                                <table class="detections-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Detection</th>
+                                            <th>Class</th>
+                                            <th>Confidence</th>
+                                            <th>Severity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="detections-table-body">
+                                        <!-- Will be populated via JavaScript -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div id="trend-analysis" class="result-card hidden">
+                            <h4>Historical Trend Analysis</h4>
+                            <div class="image-container">
+                                <img id="trend-image" src="" alt="Trend Analysis">
+                            </div>
+                        </div>
+
+                        <div class="form-actions center">
+                            <a id="report-link" href="" target="_blank" class="secondary-btn">
+                                <i class="fas fa-file-alt"></i> View Full Report
+                            </a>
+                            <button id="new-detection-btn" class="primary-btn">
+                                <i class="fas fa-redo"></i> New Detection
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

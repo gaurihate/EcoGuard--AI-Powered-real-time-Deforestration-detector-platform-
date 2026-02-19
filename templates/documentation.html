@@ -1,0 +1,177 @@
+<!-- templates/documentation.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation - Deforestation Detection System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-tree logo-icon"></i>
+                <h2>ForestGuard</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="{{ url_for('index') }}"><i class="fas fa-home"></i>Home</a>
+                </li>
+                <li>
+                    <a href="{{ url_for('dashboard') }}"><i class="fas fa-chart-line"></i>Dashboard</a>
+                </li>
+                <li class="active">
+                    <a href="{{ url_for('documentation') }}"><i class="fas fa-book"></i>Documentation</a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>&copy; 2025 ForestGuard</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <h1>Documentation</h1>
+                <div class="user-actions">
+                    <button id="dark-mode-toggle"><i class="fas fa-moon"></i></button>
+                </div>
+            </header>
+
+            <div class="content-container documentation">
+                <div class="doc-nav">
+                    <ul>
+                        <li><a href="#getting-started">Getting Started</a></li>
+                        <li><a href="#finding-coordinates">Finding Coordinates</a></li>
+                        <li><a href="#parameters">Parameters Explained</a></li>
+                        <li><a href="#interpreting-results">Interpreting Results</a></li>
+                        <li><a href="#api-reference">API Reference</a></li>
+                    </ul>
+                </div>
+
+                <div class="doc-content">
+                    <section id="getting-started">
+                        <h2>Getting Started</h2>
+                        <p>The ForestGuard Deforestation Detection System is designed to help monitor forest changes using satellite imagery and artificial intelligence. The system accesses Sentinel-2 satellite data and uses object detection algorithms to identify potential deforestation activities.</p>
+                        
+                        <h3>How it Works</h3>
+                        <ol>
+                            <li><strong>Satellite Image Acquisition</strong>: The system fetches recent satellite imagery from the Sentinel-2 satellite constellation based on your specified location and parameters.</li>
+                            <li><strong>AI Detection</strong>: Our YOLO-based object detection model analyzes the imagery to identify signs of deforestation.</li>
+                            <li><strong>Visualization</strong>: Results are visualized on interactive maps showing the detected areas.</li>
+                            <li><strong>Reporting</strong>: Detailed reports are generated with information about the extent and severity of detected deforestation.</li>
+                        </ol>
+                    </section>
+
+                    <section id="finding-coordinates">
+                        <h2>Finding Coordinates</h2>
+                        <p>To use the system effectively, you need to provide the latitude and longitude coordinates of the area you want to monitor.</p>
+                        
+                        <h3>How to Find Coordinates:</h3>
+                        <ol>
+                            <li>Open <a href="https://www.google.com/maps" target="_blank">Google Maps</a></li>
+                            <li>Right-click on the location you want to monitor</li>
+                            <li>Select "What's here?" from the context menu</li>
+                            <li>Coordinates will appear at the bottom of the screen</li>
+                        </ol>
+                        
+                        <div class="tip-box">
+                            <p><strong>Tip:</strong> For monitoring forests, try to select coordinates that are in the center of the forest area you want to analyze.</p>
+                        </div>
+                    </section>
+
+                    <section id="parameters">
+                        <h2>Parameters Explained</h2>
+                        
+                        <h3>Area Size</h3>
+                        <p>This parameter determines the size of the area around the specified coordinates that will be analyzed. The value is in degrees.</p>
+                        <ul>
+                            <li><strong>0.01</strong>: Approximately 1 km² (recommended for focused analysis)</li>
+                            <li><strong>0.05</strong>: Approximately 25 km² (recommended for broader analysis)</li>
+                            <li><strong>0.1</strong>: Approximately 100 km² (larger areas may require more processing time)</li>
+                        </ul>
+                        
+                        <h3>Days Back</h3>
+                        <p>This parameter specifies how far back in time the system should look for satellite imagery.</p>
+                        <ul>
+                            <li><strong>7</strong>: Very recent imagery (last week)</li>
+                            <li><strong>30</strong>: Recent imagery (last month, recommended)</li>
+                            <li><strong>90</strong>: Historical imagery (last three months)</li>
+                        </ul>
+                        
+                        <h3>Max Cloud Coverage</h3>
+                        <p>This parameter limits the amount of cloud cover acceptable in the satellite imagery.</p>
+                        <ul>
+                            <li><strong>10%</strong>: Very clear imagery (may limit available images)</li>
+                            <li><strong>20%</strong>: Good balance (recommended)</li>
+                            <li><strong>50%</strong>: Accept more cloud coverage (use when recent imagery is critical)</li>
+                        </ul>
+                    </section>
+
+                    <section id="interpreting-results">
+                        <h2>Interpreting Results</h2>
+                        
+                        <h3>Detection Classes</h3>
+                        <p>The system can identify different types of deforestation activities:</p>
+                        <ul>
+                            <li><strong>Clearing</strong>: Complete removal of forest cover</li>
+                            <li><strong>Logging</strong>: Selective cutting of trees</li>
+                            <li><strong>Road</strong>: New roads cutting through forest areas</li>
+                            <li><strong>Mining</strong>: Mining activities in forested areas</li>
+                        </ul>
+                        
+                        <h3>Confidence Levels</h3>
+                        <p>Each detection comes with a confidence score:</p>
+                        <ul>
+                            <li><strong>High Confidence</strong> (>70%): Very likely deforestation activity</li>
+                            <li><strong>Medium Confidence</strong> (40-70%): Potential deforestation activity</li>
+                            <li><strong>Low Confidence</strong> (<40%): Possible deforestation activity, requires verification</li>
+                        </ul>
+                        
+                        <h3>Map Visualization</h3>
+                        <p>The generated map shows:</p>
+                        <ul>
+                            <li>The satellite image of the area</li>
+                            <li>Color-coded bounding boxes around detected deforestation</li>
+                            <li>Markers with detailed information about each detection</li>
+                        </ul>
+                    </section>
+
+                    <section id="api-reference">
+                        <h2>API Reference</h2>
+                        <p>For programmatic access, the system offers a RESTful API.</p>
+                        
+                        <h3>Endpoint: /api/detect</h3>
+                        <p><strong>Method:</strong> POST</p>
+                        <p><strong>Description:</strong> Start a deforestation detection process</p>
+                        <pre>
+{
+  "latitude": 3.162456,
+  "longitude": 73.498672,
+  "area_size": 0.01,
+  "days_back": 30,
+  "cloud_coverage": 20,
+  "email": "user@example.com",
+  "trends": true
+}
+                        </pre>
+                        
+                        <h3>Endpoint: /api/status/{task_id}</h3>
+                        <p><strong>Method:</strong> GET</p>
+                        <p><strong>Description:</strong> Check the status of a detection task</p>
+                        
+                        <h3>Endpoint: /api/past-analyses</h3>
+                        <p><strong>Method:</strong> GET</p>
+                        <p><strong>Description:</strong> Get a list of past analyses</p>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

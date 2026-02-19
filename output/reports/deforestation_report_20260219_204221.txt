@@ -1,0 +1,14 @@
+DEFORESTATION DETECTION REPORT
+============================
+
+Date and Time: 2026-02-19 20:42:21
+Location: -3.4653, -62.2159
+Satellite Image: satellite_20260219_204213.jpg
+Map Visualization: deforestation_map_20260219_204221.html
+
+DETECTION RESULTS
+----------------
+No deforestation detected in this area.
+RECOMMENDATIONS
+---------------
+No action required at this time. Continue monitoring.

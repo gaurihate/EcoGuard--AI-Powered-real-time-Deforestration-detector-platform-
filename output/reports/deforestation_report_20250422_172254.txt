@@ -1,0 +1,14 @@
+DEFORESTATION DETECTION REPORT
+============================
+
+Date and Time: 2025-04-22 17:22:54
+Location: 12.9716, 77.5946
+Satellite Image: satellite_20250422_172251.jpg
+Map Visualization: deforestation_map_20250422_172254.html
+
+DETECTION RESULTS
+----------------
+No deforestation detected in this area.
+RECOMMENDATIONS
+---------------
+No action required at this time. Continue monitoring.

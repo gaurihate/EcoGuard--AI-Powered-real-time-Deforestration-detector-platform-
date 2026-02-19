@@ -1,0 +1,555 @@
+DEFORESTATION DETECTION REPORT
+============================
+
+Date and Time: 2025-04-23 19:32:01
+Location: 13.0, 80.27
+Satellite Image: satellite_20250423_193200.jpg
+Map Visualization: deforestation_map_20250423_193201.html
+
+DETECTION RESULTS
+----------------
+Number of detections: 89
+
+Detection 1:
+  Class: water
+  Confidence: 84.23%
+  Affected Area: 44.30% of image
+  Severity: High
+
+Detection 2:
+  Class: building
+  Confidence: 61.72%
+  Affected Area: 0.36% of image
+  Severity: Medium
+
+Detection 3:
+  Class: water
+  Confidence: 59.37%
+  Affected Area: 18.17% of image
+  Severity: Medium
+
+Detection 4:
+  Class: building
+  Confidence: 52.71%
+  Affected Area: 0.11% of image
+  Severity: Medium
+
+Detection 5:
+  Class: Tin_Shade
+  Confidence: 51.49%
+  Affected Area: 0.08% of image
+  Severity: Medium
+
+Detection 6:
+  Class: building
+  Confidence: 51.15%
+  Affected Area: 0.12% of image
+  Severity: Medium
+
+Detection 7:
+  Class: building
+  Confidence: 46.16%
+  Affected Area: 0.06% of image
+  Severity: Medium
+
+Detection 8:
+  Class: Tin_Shade
+  Confidence: 45.90%
+  Affected Area: 0.09% of image
+  Severity: Medium
+
+Detection 9:
+  Class: Tin_Shade
+  Confidence: 45.25%
+  Affected Area: 0.08% of image
+  Severity: Medium
+
+Detection 10:
+  Class: Tin_Shade
+  Confidence: 45.02%
+  Affected Area: 0.05% of image
+  Severity: Medium
+
+Detection 11:
+  Class: building
+  Confidence: 43.95%
+  Affected Area: 0.26% of image
+  Severity: Medium
+
+Detection 12:
+  Class: Tin_Shade
+  Confidence: 43.26%
+  Affected Area: 0.04% of image
+  Severity: Medium
+
+Detection 13:
+  Class: Tin_Shade
+  Confidence: 41.17%
+  Affected Area: 0.08% of image
+  Severity: Medium
+
+Detection 14:
+  Class: Tin_Shade
+  Confidence: 39.61%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 15:
+  Class: Tin_Shade
+  Confidence: 39.56%
+  Affected Area: 0.10% of image
+  Severity: Low
+
+Detection 16:
+  Class: Tin_Shade
+  Confidence: 39.22%
+  Affected Area: 0.12% of image
+  Severity: Low
+
+Detection 17:
+  Class: building
+  Confidence: 38.93%
+  Affected Area: 0.10% of image
+  Severity: Low
+
+Detection 18:
+  Class: building
+  Confidence: 38.91%
+  Affected Area: 0.12% of image
+  Severity: Low
+
+Detection 19:
+  Class: Tin_Shade
+  Confidence: 37.95%
+  Affected Area: 0.21% of image
+  Severity: Low
+
+Detection 20:
+  Class: building
+  Confidence: 37.82%
+  Affected Area: 0.07% of image
+  Severity: Low
+
+Detection 21:
+  Class: Tin_Shade
+  Confidence: 37.75%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 22:
+  Class: Tin_Shade
+  Confidence: 37.55%
+  Affected Area: 0.18% of image
+  Severity: Low
+
+Detection 23:
+  Class: Tin_Shade
+  Confidence: 37.24%
+  Affected Area: 0.10% of image
+  Severity: Low
+
+Detection 24:
+  Class: Tin_Shade
+  Confidence: 37.10%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 25:
+  Class: Tin_Shade
+  Confidence: 36.45%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 26:
+  Class: building
+  Confidence: 36.05%
+  Affected Area: 0.18% of image
+  Severity: Low
+
+Detection 27:
+  Class: Tin_Shade
+  Confidence: 35.59%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 28:
+  Class: Tin_Shade
+  Confidence: 35.42%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 29:
+  Class: building
+  Confidence: 34.95%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 30:
+  Class: Tin_Shade
+  Confidence: 34.91%
+  Affected Area: 0.08% of image
+  Severity: Low
+
+Detection 31:
+  Class: Tin_Shade
+  Confidence: 34.59%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 32:
+  Class: Tin_Shade
+  Confidence: 34.55%
+  Affected Area: 0.26% of image
+  Severity: Low
+
+Detection 33:
+  Class: Tin_Shade
+  Confidence: 34.46%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 34:
+  Class: Tin_Shade
+  Confidence: 34.23%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 35:
+  Class: Tin_Shade
+  Confidence: 33.98%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 36:
+  Class: Tin_Shade
+  Confidence: 33.75%
+  Affected Area: 0.08% of image
+  Severity: Low
+
+Detection 37:
+  Class: building
+  Confidence: 32.90%
+  Affected Area: 0.75% of image
+  Severity: Low
+
+Detection 38:
+  Class: building
+  Confidence: 32.16%
+  Affected Area: 0.15% of image
+  Severity: Low
+
+Detection 39:
+  Class: Tin_Shade
+  Confidence: 31.83%
+  Affected Area: 0.12% of image
+  Severity: Low
+
+Detection 40:
+  Class: Tin_Shade
+  Confidence: 31.63%
+  Affected Area: 0.15% of image
+  Severity: Low
+
+Detection 41:
+  Class: building
+  Confidence: 31.21%
+  Affected Area: 0.12% of image
+  Severity: Low
+
+Detection 42:
+  Class: Tin_Shade
+  Confidence: 31.07%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 43:
+  Class: Tin_Shade
+  Confidence: 30.91%
+  Affected Area: 0.08% of image
+  Severity: Low
+
+Detection 44:
+  Class: Tin_Shade
+  Confidence: 30.44%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 45:
+  Class: building
+  Confidence: 30.33%
+  Affected Area: 0.12% of image
+  Severity: Low
+
+Detection 46:
+  Class: Tin_Shade
+  Confidence: 30.25%
+  Affected Area: 0.07% of image
+  Severity: Low
+
+Detection 47:
+  Class: Tin_Shade
+  Confidence: 30.17%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 48:
+  Class: Tin_Shade
+  Confidence: 29.97%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 49:
+  Class: building
+  Confidence: 29.80%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 50:
+  Class: Tin_Shade
+  Confidence: 29.44%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 51:
+  Class: Tin_Shade
+  Confidence: 29.36%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 52:
+  Class: building
+  Confidence: 29.33%
+  Affected Area: 0.07% of image
+  Severity: Low
+
+Detection 53:
+  Class: Tin_Shade
+  Confidence: 29.05%
+  Affected Area: 0.24% of image
+  Severity: Low
+
+Detection 54:
+  Class: Tin_Shade
+  Confidence: 28.96%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 55:
+  Class: Tin_Shade
+  Confidence: 28.96%
+  Affected Area: 0.15% of image
+  Severity: Low
+
+Detection 56:
+  Class: Tin_Shade
+  Confidence: 28.82%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 57:
+  Class: building
+  Confidence: 28.73%
+  Affected Area: 0.17% of image
+  Severity: Low
+
+Detection 58:
+  Class: Tin_Shade
+  Confidence: 28.68%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 59:
+  Class: Tin_Shade
+  Confidence: 28.68%
+  Affected Area: 0.09% of image
+  Severity: Low
+
+Detection 60:
+  Class: Tin_Shade
+  Confidence: 28.56%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 61:
+  Class: Tin_Shade
+  Confidence: 28.54%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 62:
+  Class: Tin_Shade
+  Confidence: 27.85%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 63:
+  Class: Tin_Shade
+  Confidence: 27.83%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 64:
+  Class: Tin_Shade
+  Confidence: 27.74%
+  Affected Area: 0.10% of image
+  Severity: Low
+
+Detection 65:
+  Class: Tin_Shade
+  Confidence: 27.52%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 66:
+  Class: building
+  Confidence: 27.48%
+  Affected Area: 0.17% of image
+  Severity: Low
+
+Detection 67:
+  Class: Tin_Shade
+  Confidence: 27.26%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 68:
+  Class: Tin_Shade
+  Confidence: 27.22%
+  Affected Area: 0.10% of image
+  Severity: Low
+
+Detection 69:
+  Class: Tin_Shade
+  Confidence: 27.10%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 70:
+  Class: Tin_Shade
+  Confidence: 27.02%
+  Affected Area: 0.09% of image
+  Severity: Low
+
+Detection 71:
+  Class: Tin_Shade
+  Confidence: 26.91%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 72:
+  Class: Tin_Shade
+  Confidence: 26.88%
+  Affected Area: 0.22% of image
+  Severity: Low
+
+Detection 73:
+  Class: Tin_Shade
+  Confidence: 26.67%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 74:
+  Class: Tin_Shade
+  Confidence: 26.47%
+  Affected Area: 0.11% of image
+  Severity: Low
+
+Detection 75:
+  Class: Tin_Shade
+  Confidence: 26.39%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 76:
+  Class: Tin_Shade
+  Confidence: 26.30%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 77:
+  Class: Tin_Shade
+  Confidence: 26.28%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 78:
+  Class: Tin_Shade
+  Confidence: 26.05%
+  Affected Area: 0.13% of image
+  Severity: Low
+
+Detection 79:
+  Class: Tin_Shade
+  Confidence: 26.04%
+  Affected Area: 0.06% of image
+  Severity: Low
+
+Detection 80:
+  Class: Tin_Shade
+  Confidence: 25.83%
+  Affected Area: 0.13% of image
+  Severity: Low
+
+Detection 81:
+  Class: Tin_Shade
+  Confidence: 25.67%
+  Affected Area: 0.13% of image
+  Severity: Low
+
+Detection 82:
+  Class: Tin_Shade
+  Confidence: 25.64%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Detection 83:
+  Class: Tin_Shade
+  Confidence: 25.55%
+  Affected Area: 0.09% of image
+  Severity: Low
+
+Detection 84:
+  Class: Tin_Shade
+  Confidence: 25.48%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 85:
+  Class: Tin_Shade
+  Confidence: 25.44%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 86:
+  Class: Tin_Shade
+  Confidence: 25.37%
+  Affected Area: 0.05% of image
+  Severity: Low
+
+Detection 87:
+  Class: Tin_Shade
+  Confidence: 25.37%
+  Affected Area: 0.03% of image
+  Severity: Low
+
+Detection 88:
+  Class: Tin_Shade
+  Confidence: 25.22%
+  Affected Area: 0.14% of image
+  Severity: Low
+
+Detection 89:
+  Class: Tin_Shade
+  Confidence: 25.20%
+  Affected Area: 0.04% of image
+  Severity: Low
+
+Total affected area: 70.81% of image
+High confidence affected area: 44.30% of image
+
+RECOMMENDATIONS
+---------------
+URGENT ACTION REQUIRED: High confidence deforestation detected.
+- Dispatch field team for ground verification
+- Alert local authorities
+- Schedule follow-up satellite monitoring in 7 days
